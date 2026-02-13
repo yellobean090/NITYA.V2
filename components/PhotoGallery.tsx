@@ -10,7 +10,7 @@ const PhotoGallery: React.FC<GalleryProps> = ({ memories }) => {
   return (
     <div className="py-16 px-6 md:px-20 bg-transparent relative z-10">
       <h2 className="text-4xl md:text-6xl font-romantic text-rose-300 text-center mb-12 drop-shadow-md">
-        Our Beautiful Memories
+        My Beautiful
       </h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10">
         {memories.map((memory) => (

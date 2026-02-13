@@ -13,12 +13,12 @@ const App: React.FC = () => {
 
   // PLACEHOLDER IMAGES: Replace these with actual images of NITYA!
   const memories: Memory[] = [
-    { id: 1, url: 'https://picsum.photos/800/1000?random=1', caption: 'SWEET', date: 'FOREVER' },
-    { id: 2, url: 'https://picsum.photos/800/1000?random=2', caption: 'That beautiful smile of yours.', date: 'KEEP SMILING' },
-    { id: 3, url: 'https://picsum.photos/800/1000?random=3', caption: 'CUTE', date: 'ALWAYS' },
-    { id: 4, url: 'https://picsum.photos/800/1000?random=4', caption: 'LOVELY', date: 'ALL THE TIME' },
-    { id: 5, url: 'https://picsum.photos/800/1000?random=5', caption: 'SILLY', date: 'CRAZY' },
-    { id: 6, url: 'https://picsum.photos/800/1000?random=6', caption: 'BEAUTIFUL', date: 'Than the world' },
+    { id: 1, url: 'https://raw.githubusercontent.com/yellobean090/NITYA.V2/refs/heads/main/assets/photos/NITYA-1.jpeg', caption: 'SWEET', date: 'FOREVER' },
+    { id: 2, url: 'https://raw.githubusercontent.com/yellobean090/NITYA.V2/refs/heads/main/assets/photos/NITYA-2.jpeg', caption: 'That beautiful smile of yours.', date: 'KEEP SMILING' },
+    { id: 3, url: 'https://raw.githubusercontent.com/yellobean090/NITYA.V2/refs/heads/main/assets/photos/NITYA-3.jpeg', caption: 'CUTE', date: 'ALWAYS' },
+    { id: 4, url: 'https://raw.githubusercontent.com/yellobean090/NITYA.V2/refs/heads/main/assets/photos/NITYA-4.jpeg', caption: 'LOVELY', date: 'ALL THE TIME' },
+    { id: 5, url: 'https://raw.githubusercontent.com/yellobean090/NITYA.V2/refs/heads/main/assets/photos/NITYA-5.jpeg', caption: 'SILLY', date: 'CRAZY' },
+    { id: 6, url: 'https://raw.githubusercontent.com/yellobean090/NITYA.V2/refs/heads/main/assets/photos/NITYA-6.jpeg', caption: 'BEAUTIFUL', date: 'Than the world' },
   ];
 
   const handleStart = () => {
